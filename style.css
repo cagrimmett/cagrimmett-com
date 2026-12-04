@@ -554,11 +554,12 @@ h3 {
 
 /* === blog: full posts, one after another === */
 /* The page title has to outrank the post titles beneath it. */
-.blog .cg-head {
+/* Keyed on the stream, not .blog, so category, tag and date archives match. */
+.cg-head:has(~ .cg-stream) {
 	margin-block-end: 3rem;
 }
 
-.blog .cg-head h1 {
+.cg-head:has(~ .cg-stream) h1 {
 	font-size: var(--wp--preset--font-size--xx-large);
 	line-height: 1.1;
 }
